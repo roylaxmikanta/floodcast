@@ -588,14 +588,7 @@ FloodCast v2 (this repository) supersedes it by shifting to **continuous streamf
 
 ## 👥 Contributors
 
-This project was jointly developed by:
-
-| Name | Contribution |
-|---|---|
-| **Laxmikanta Roy** | Project Lead · Architecture Design · Feature Engineering |
-| **Sridip Basu** | Model Development · Training Pipeline |
-| **Harsh Jain** | Data Processing · Evaluation & Analysis |
-
+This project was jointly developed by **Laxmikanta Roy** **Sridip Basu** and **Harsh Jain**.  
 ---
 
 *Built with the goal of giving communities earlier, more accurate flood warnings.*
